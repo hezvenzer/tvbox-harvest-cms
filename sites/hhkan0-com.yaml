@@ -34,21 +34,21 @@ detect:
       - stage: preflight
         status: 850
         server: 'nginx '
-        robots_status: 850
+        robots_status: 200
         go_default_404: false
       - stage: tier1_no_match
         tried:
           - path: /api.php/provide/vod/
-            status: 850
+            status: 403
             json: false
           - path: /api.php/provide/vod/at/json/
-            status: 850
+            status: 403
             json: false
           - path: /api.php/provide/vod
-            status: 850
+            status: 403
             json: false
           - path: /api/provide/vod/
-            status: 850
+            status: 403
             json: false
       - stage: tier2_no_match
         candidates_tried: 0
@@ -64,7 +64,7 @@ detect:
       is_html: true
       maccms_markers: []
       detail_link_clusters: []
-  checked_at: '2026-11-28T12:01:01+00:00'
+  checked_at: '2026-11-29T12:08:31+00:00'
   result: auto
   tier: 0
   status: unknown
