@@ -53,7 +53,7 @@ detect:
       - stage: tier2_no_match
         candidates_tried: 5
       - stage: tier3_probe
-        sample: https://missav.ws/en/fns-277
+        sample: https://missav.ws/en/ftht-370
         static_m3u8: 0
         extracted_episodes: 0
         player_marker_count: 2
@@ -68,14 +68,14 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 338738
+      html_bytes: 337373
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 117
+          count: 126
         - pattern: /{id}/en/{id}
-          count: 53
+          count: 46
         - pattern: /{id}
           count: 25
         - pattern: /localizedUrl(
@@ -86,12 +86,12 @@ detect:
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /en/luxu-1259-uncensored-leak
+        - pattern: /en/dldss-388-english-subtitle
           count: 4
-      detail_html_bytes: 207606
-      detail_sample_url: https://missav.ws/en/fns-277
+      detail_html_bytes: 208084
+      detail_sample_url: https://missav.ws/en/ftht-370
       detail_cluster: /en/{id}
-  checked_at: '2026-11-29T12:06:05+00:00'
+  checked_at: '2026-11-30T13:53:16+00:00'
   result: auto
   tier: 0
   status: unknown
