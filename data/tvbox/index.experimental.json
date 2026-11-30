@@ -376,14 +376,6 @@
         ],
         "official_only": true
       }
-    },
-    {
-      "name": "4K",
-      "type": 1,
-      "url": "https://tv.lxyy.club/json-player.php?route=official_mx0bc9vn&url=",
-      "ext": {
-        "official_only": true
-      }
     }
   ],
   "flags": [],
@@ -393,13 +385,13 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "experimental-46306924764",
-  "generated_at": "2026-11-29T20:37:18+00:00",
+  "version": "experimental-46381078000",
+  "generated_at": "2026-11-30T08:28:49+00:00",
   "generated_by": "tvbox-harvest",
+  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
     "hlzy-my",
-    "lxyy-4k60",
     "mtzy",
     "p2100",
     "taopian",
