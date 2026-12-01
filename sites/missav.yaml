@@ -53,7 +53,7 @@ detect:
       - stage: tier2_no_match
         candidates_tried: 5
       - stage: tier3_probe
-        sample: https://missav.ws/en/ftht-370
+        sample: https://missav.ws/en/siro-5778
         static_m3u8: 0
         extracted_episodes: 0
         player_marker_count: 2
@@ -68,14 +68,14 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 337373
+      html_bytes: 332089
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 126
+          count: 120
         - pattern: /{id}/en/{id}
-          count: 46
+          count: 60
         - pattern: /{id}
           count: 25
         - pattern: /localizedUrl(
@@ -86,12 +86,12 @@ detect:
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /en/dldss-388-english-subtitle
-          count: 4
-      detail_html_bytes: 208084
-      detail_sample_url: https://missav.ws/en/ftht-370
+        - pattern: /en/vip
+          count: 3
+      detail_html_bytes: 200785
+      detail_sample_url: https://missav.ws/en/siro-5778
       detail_cluster: /en/{id}
-  checked_at: '2026-11-30T13:53:16+00:00'
+  checked_at: '2026-12-01T21:18:30+00:00'
   result: auto
   tier: 0
   status: unknown

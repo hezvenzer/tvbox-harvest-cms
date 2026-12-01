@@ -39,18 +39,21 @@ detect:
       - stage: tier1_no_match
         tried:
           - path: /api.php/provide/vod/
-            error: ''
+            status: 404
+            json: false
           - path: /api.php/provide/vod/at/json/
-            error: HTTP 502 from https://www.libvio.cam/api.php/provide/vod/at/json/
+            status: 404
+            json: false
           - path: /api.php/provide/vod
-            error: 'circuit open for libvio: 6 consecutive failures'
+            status: 404
+            json: false
           - path: /api/provide/vod/
-            error: 'circuit open for libvio: 6 consecutive failures'
+            status: 404
+            json: false
       - stage: tier2_no_match
         candidates_tried: 0
       - stage: tier3_probe
-        sample: https://www.libvio.cam/detail/5813848.html
-        detail_error: 'CircuitOpen: circuit open for libvio: 6 consecutive failures'
+        sample: https://www.libvio.cam/detail/5813959.html
         static_m3u8: 0
         extracted_episodes: 0
         player_marker_count: 0
@@ -58,11 +61,10 @@ detect:
         error: "Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell\n\
           ╔═════════════════════════════"
       - stage: indeterminate
-    notes:
-      - 'detail fetch failed: CircuitOpen: circuit open for libvio: 6 consecutive failures'
+    notes: []
     facts:
       server: 'cloudflare'
-      html_bytes: 71321
+      html_bytes: 70252
       is_html: true
       maccms_markers:
         - maccms
@@ -81,10 +83,10 @@ detect:
           count: 1
         - pattern: /cdn-cgi/l/email-protection
           count: 1
-      detail_html_bytes: 0
-      detail_sample_url: https://www.libvio.cam/detail/5813848.html
+      detail_html_bytes: 23065
+      detail_sample_url: https://www.libvio.cam/detail/5813959.html
       detail_cluster: /detail/{slug}.html
-  checked_at: '2026-11-30T13:54:53+00:00'
+  checked_at: '2026-12-01T21:18:22+00:00'
   result: auto
   tier: 0
   status: unknown
