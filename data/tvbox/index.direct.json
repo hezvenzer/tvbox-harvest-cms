@@ -355,8 +355,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-47019700850",
-  "generated_at": "2026-12-03T02:35:37+00:00",
+  "version": "direct-47057066351",
+  "generated_at": "2026-12-03T07:26:57+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -367,6 +367,7 @@
   "_carried_over": [
     "dbzy",
     "hlzy-my",
+    "lzizy",
     "mtzy",
     "p2100",
     "taopian"
