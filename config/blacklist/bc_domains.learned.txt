@@ -450,3 +450,7 @@ v.cdnlz28.com  # auto: 52 hits
 v.cdnlz21.com  # auto: 6 hits
 m3u8.doyinapi.com  # auto: 300 hits
 v.lzcdn27.com  # auto: 150 hits
+m3u8.doyinapi.com  # auto: 17 hits
+v.lzcdn27.com  # auto: 132 hits
+v.cdnlz28.com  # auto: 56 hits
+v.cdnlz21.com  # auto: 10 hits
