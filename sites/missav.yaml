@@ -68,14 +68,14 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 341590
+      html_bytes: 335241
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 131
+          count: 129
         - pattern: /{id}/en/{id}
-          count: 52
+          count: 48
         - pattern: /{id}
           count: 29
         - pattern: /localizedUrl(
@@ -86,12 +86,12 @@ detect:
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /en/vip
-          count: 3
-      detail_html_bytes: 223204
+        - pattern: /en/stars-184-english-subtitle
+          count: 4
+      detail_html_bytes: 224422
       detail_sample_url: https://missav.ws/en/dldss-579
       detail_cluster: /en/{id}
-  checked_at: '2026-12-06T12:04:09+00:00'
+  checked_at: '2026-12-07T13:41:00+00:00'
   result: auto
   tier: 0
   status: unknown
