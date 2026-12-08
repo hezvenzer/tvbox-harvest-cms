@@ -53,7 +53,7 @@ detect:
       - stage: tier2_no_match
         candidates_tried: 5
       - stage: tier3_probe
-        sample: https://missav.ws/en/dldss-579
+        sample: https://missav.ws/en/dldss-596
         static_m3u8: 0
         extracted_episodes: 0
         player_marker_count: 2
@@ -68,30 +68,30 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 335241
+      html_bytes: 335573
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 129
+          count: 121
         - pattern: /{id}/en/{id}
-          count: 48
+          count: 38
         - pattern: /{id}
           count: 29
         - pattern: /localizedUrl(
           count: 24
         - pattern: /itemUrl(item)
           count: 20
+        - pattern: /dm5/en/{id}
+          count: 6
+        - pattern: /dm1/en/{id}
+          count: 6
         - pattern: /{id}/en/uncensored-leak
           count: 4
-        - pattern: '/item.dvd_id '
-          count: 4
-        - pattern: /en/stars-184-english-subtitle
-          count: 4
-      detail_html_bytes: 224422
-      detail_sample_url: https://missav.ws/en/dldss-579
+      detail_html_bytes: 210227
+      detail_sample_url: https://missav.ws/en/dldss-596
       detail_cluster: /en/{id}
-  checked_at: '2026-12-07T13:41:00+00:00'
+  checked_at: '2026-12-08T14:35:49+00:00'
   result: auto
   tier: 0
   status: unknown
