@@ -675,3 +675,14 @@ sites:
     vods: 0
     lines: 0
     filtered: 0
+- key: naixxzy-com
+  name: 奶香香
+  base_url: https://naixxzy.com
+  adapter: maccms_v10
+  tier: 1
+  enabled: true
+  origin:
+    type: issue
+    issue: 39
+    at: '2026-12-10T08:46:37+00:00'
+  last_run: {}
