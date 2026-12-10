@@ -483,22 +483,6 @@ sites:
     vods: 99
     lines: 99
     filtered: 0
-- key: api-apibdzy-com
-  name: 百度云资源
-  base_url: https://api.apibdzy.com
-  adapter: maccms_v10
-  tier: 1
-  enabled: true
-  origin:
-    type: issue
-    issue: 16
-    at: '2026-10-31T13:24:00+00:00'
-  last_run:
-    at: '2026-12-10T03:07:57+00:00'
-    status: failed
-    vods: 0
-    lines: 0
-    filtered: 0
 - key: y-ds05-cn
   name: 独
   base_url: http://y.ds05.cn
