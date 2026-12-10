@@ -307,7 +307,7 @@
       "api": "https://api.weimizy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -395,8 +395,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-48504486841",
-  "generated_at": "2026-12-10T08:28:07+00:00",
+  "version": "direct-48505649818",
+  "generated_at": "2026-12-10T08:34:40+00:00",
   "generated_by": "tvbox-harvest",
   "_carried_over": [
     "aosikazy9",
@@ -419,6 +419,7 @@
     "taopian",
     "tyyszy",
     "validation-lziapi",
+    "weimizy",
     "xsd-sdzyapi-com",
     "zuida"
   ]
