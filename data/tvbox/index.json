@@ -7,7 +7,7 @@
       "api": "https://aosikazy9.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -22,7 +22,7 @@
       "api": "https://api.wsyzy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -37,7 +37,7 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -142,7 +142,7 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -187,7 +187,7 @@
       "api": "https://naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -202,7 +202,7 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -217,7 +217,7 @@
       "api": "https://api.okzyw.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -262,7 +262,7 @@
       "api": "https://suoniapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -337,7 +337,7 @@
       "api": "https://api.weimizy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -352,7 +352,7 @@
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -425,33 +425,20 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-48509367605",
-  "generated_at": "2026-12-10T08:58:04+00:00",
+  "version": "direct-48615211701",
+  "generated_at": "2026-12-10T18:32:12+00:00",
   "generated_by": "tvbox-harvest",
+  "_skipped": [
+    {
+      "key": "lxyy-4k60",
+      "reason": "no_api"
+    }
+  ],
   "_carried_over": [
-    "aosikazy9",
-    "api-wsyzy-net",
-    "cj-yayazy-net",
     "dbzy",
-    "ffzy",
-    "guangsu",
     "hlzy-my",
-    "jinyingzy",
-    "jszy",
-    "kuaichezy",
-    "lzizy",
     "mtzy",
-    "naixxzy-com",
-    "niuniuzy",
-    "ok",
     "p2100",
-    "subozy",
-    "suoniapi-com",
-    "taopian",
-    "tyyszy",
-    "validation-lziapi",
-    "weimizy",
-    "xsd-sdzyapi-com",
-    "zuida"
+    "taopian"
   ]
 }

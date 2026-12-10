@@ -45,7 +45,8 @@ detect:
             status: 403
             json: false
           - path: /api.php/provide/vod
-            error: All connection attempts failed
+            status: 403
+            json: false
           - path: /api/provide/vod/
             status: 403
             json: false
@@ -63,7 +64,7 @@ detect:
       is_html: true
       maccms_markers: []
       detail_link_clusters: []
-  checked_at: '2026-12-09T17:01:14+00:00'
+  checked_at: '2026-12-10T18:29:34+00:00'
   result: auto
   tier: 0
   status: unknown
