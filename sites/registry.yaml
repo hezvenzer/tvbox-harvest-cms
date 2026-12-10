@@ -659,3 +659,14 @@ sites:
     vods: 300
     lines: 300
     filtered: 12
+- key: daiduzy
+  name: daiduzy
+  base_url: https://api.apibdzy.com
+  adapter: maccms_v10
+  tier: 1
+  enabled: true
+  origin:
+    type: issue
+    issue: 38
+    at: '2026-12-10T08:33:20+00:00'
+  last_run: {}
