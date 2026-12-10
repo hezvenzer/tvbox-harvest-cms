@@ -691,3 +691,14 @@ sites:
     vods: 300
     lines: 300
     filtered: 0
+- key: ty-tyyszy5-com
+  name: 天涯
+  base_url: https://ty.tyyszy5.com
+  adapter: maccms_v10
+  tier: 1
+  enabled: true
+  origin:
+    type: issue
+    issue: 40
+    at: '2026-12-10T08:56:17+00:00'
+  last_run: {}
