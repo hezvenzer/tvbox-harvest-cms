@@ -250,6 +250,8 @@ https://tvbox-harvest-cms.ccbccb.workers.dev/vod/api-wsyzy-net
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/taopian
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/naixxzy-com
+https://tvbox-harvest-cms.ccbccb.workers.dev/vod/tyyszy
+https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com
 ```
 
 ## 本地运行
