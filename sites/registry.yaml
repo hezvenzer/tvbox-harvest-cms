@@ -659,3 +659,14 @@ sites:
     vods: 0
     lines: 0
     filtered: 0
+- key: weimizy
+  name: weimizy
+  base_url: https://api.weimizy.com
+  adapter: maccms_v10
+  tier: 1
+  enabled: true
+  origin:
+    type: issue
+    issue: 37
+    at: '2026-12-10T08:25:56+00:00'
+  last_run: {}
