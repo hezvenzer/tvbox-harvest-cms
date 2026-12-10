@@ -181,6 +181,21 @@
       }
     },
     {
+      "key": "naixxzy-com",
+      "name": "奶香香",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    },
+    {
       "key": "niuniuzy",
       "name": "牛牛资源",
       "type": 1,
@@ -395,8 +410,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-48505649818",
-  "generated_at": "2026-12-10T08:34:40+00:00",
+  "version": "direct-48507793626",
+  "generated_at": "2026-12-10T08:48:12+00:00",
   "generated_by": "tvbox-harvest",
   "_carried_over": [
     "aosikazy9",

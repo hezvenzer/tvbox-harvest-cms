@@ -685,4 +685,9 @@ sites:
     type: issue
     issue: 39
     at: '2026-12-10T08:46:37+00:00'
-  last_run: {}
+  last_run:
+    at: '2026-12-10T08:47:47+00:00'
+    status: ok
+    vods: 300
+    lines: 300
+    filtered: 0
