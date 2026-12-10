@@ -1,0 +1,31 @@
+{
+  "sites": [
+    {
+      "key": "ty-tyyszy5-com",
+      "name": "天涯",
+      "type": 1,
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "spider": "",
+  "author": "tvbox-harvest",
+  "wallpaper": "",
+  "ua": "",
+  "requestHeader": {},
+  "version": "site-48509367605",
+  "generated_at": "2026-12-10T08:58:04+00:00",
+  "generated_by": "tvbox-harvest"
+}

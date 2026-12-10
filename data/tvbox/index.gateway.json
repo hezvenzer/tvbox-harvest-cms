@@ -202,7 +202,7 @@
       "api": "https://naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -293,6 +293,21 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    },
+    {
+      "key": "ty-tyyszy5-com",
+      "name": "天涯",
+      "type": 1,
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -440,8 +455,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-48507793626",
-  "generated_at": "2026-12-10T08:48:12+00:00",
+  "version": "gateway-48509367605",
+  "generated_at": "2026-12-10T08:58:04+00:00",
   "generated_by": "tvbox-harvest",
   "_carried_over": [
     "aosikazy9",
@@ -457,6 +472,7 @@
     "lxyy-4k60",
     "lzizy",
     "mtzy",
+    "naixxzy-com",
     "niuniuzy",
     "ok",
     "p2100",
