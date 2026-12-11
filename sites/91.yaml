@@ -59,7 +59,7 @@ detect:
       is_html: false
       maccms_markers: []
       detail_link_clusters: []
-  checked_at: '2026-12-10T18:27:45+00:00'
+  checked_at: '2026-12-11T19:47:26+00:00'
   result: auto
   tier: 0
   status: unknown
