@@ -446,6 +446,14 @@
         ],
         "official_only": true
       }
+    },
+    {
+      "name": "SD4K",
+      "type": 1,
+      "url": "https://tv.lxyy.club/json-player.php?route=official_mxlngch0&url=",
+      "ext": {
+        "official_only": true
+      }
     }
   ],
   "flags": [],
@@ -455,8 +463,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-49066576829",
-  "generated_at": "2026-12-13T04:33:56+00:00",
+  "version": "gateway-49143132143",
+  "generated_at": "2026-12-13T18:01:41+00:00",
   "generated_by": "tvbox-harvest",
   "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
