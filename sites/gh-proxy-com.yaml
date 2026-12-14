@@ -60,7 +60,7 @@ detect:
     notes: []
     facts:
       server: cloudflare
-      html_bytes: 69527
+      html_bytes: 69525
       is_html: true
       maccms_markers: []
       detail_link_clusters:
@@ -80,7 +80,7 @@ detect:
           count: 3
         - pattern: /link
           count: 3
-  checked_at: '2026-12-13T17:57:19+00:00'
+  checked_at: '2026-12-14T19:31:52+00:00'
   result: auto
   tier: 0
   status: unknown

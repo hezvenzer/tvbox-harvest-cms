@@ -51,7 +51,7 @@ detect:
         reason: no detail url sample
       - stage: indeterminate
     notes:
-      - 'homepage fetch failed: <StreamReset stream_id:5, error_code:1, remote_reset:True>'
+      - 'homepage fetch failed: [Errno -2] Name or service not known'
       - homepage is not an HTML document; Tier 3/4 heuristics not applicable
     facts:
       server: ''
@@ -59,7 +59,7 @@ detect:
       is_html: false
       maccms_markers: []
       detail_link_clusters: []
-  checked_at: '2026-12-13T17:57:17+00:00'
+  checked_at: '2026-12-14T19:32:04+00:00'
   result: auto
   tier: 0
   status: unknown
