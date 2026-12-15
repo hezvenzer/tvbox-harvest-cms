@@ -433,9 +433,15 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-49556564258",
-  "generated_at": "2026-12-15T14:02:33+00:00",
+  "version": "direct-49671739884",
+  "generated_at": "2026-12-15T23:24:34+00:00",
   "generated_by": "tvbox-harvest",
+  "_skipped": [
+    {
+      "key": "lxyy-4k60",
+      "reason": "no_api"
+    }
+  ],
   "_carried_over": [
     "dbzy",
     "hlzy-my",

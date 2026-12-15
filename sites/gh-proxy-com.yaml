@@ -80,7 +80,7 @@ detect:
           count: 3
         - pattern: /link
           count: 3
-  checked_at: '2026-12-14T19:31:52+00:00'
+  checked_at: '2026-12-15T23:20:09+00:00'
   result: auto
   tier: 0
   status: unknown
