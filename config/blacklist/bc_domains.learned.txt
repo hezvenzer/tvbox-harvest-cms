@@ -540,3 +540,7 @@ m3u8.doyinapi.com  # auto: 78 hits
 v.lzcdn27.com  # auto: 94 hits
 v.cdnlz28.com  # auto: 82 hits
 v.cdnlz21.com  # auto: 42 hits
+m3u8.doyinapi.com  # auto: 202 hits
+v.cdnlz28.com  # auto: 86 hits
+v.lzcdn27.com  # auto: 84 hits
+v.cdnlz21.com  # auto: 42 hits
