@@ -252,6 +252,7 @@ https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/naixxzy-com
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/tyyszy
 https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com
+https://tvbox-harvest-cms.ccbccb.workers.dev/vod/m3u8-apiyhzy-com
 ```
 
 ## 本地运行
