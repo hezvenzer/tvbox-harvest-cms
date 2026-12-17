@@ -717,4 +717,9 @@ sites:
     type: issue
     issue: 41
     at: '2026-12-17T06:03:32+00:00'
-  last_run: {}
+  last_run:
+    at: '2026-12-17T06:05:34+00:00'
+    status: ok
+    vods: 294
+    lines: 294
+    filtered: 7
