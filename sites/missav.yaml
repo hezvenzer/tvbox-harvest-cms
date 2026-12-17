@@ -68,14 +68,16 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 316334
+      html_bytes: 335922
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 120
+          count: 122
         - pattern: /{id}/en/{id}
-          count: 56
+          count: 54
+        - pattern: /{id}
+          count: 31
         - pattern: /localizedUrl(
           count: 24
         - pattern: /itemUrl(item)
@@ -84,14 +86,12 @@ detect:
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /en/vip
-          count: 3
-        - pattern: /en/actresses
-          count: 3
-      detail_html_bytes: 196520
+        - pattern: /en/naka-015-english-subtitle
+          count: 4
+      detail_html_bytes: 214301
       detail_sample_url: https://missav.ws/en/start-679
       detail_cluster: /en/{id}
-  checked_at: '2026-12-16T14:32:57+00:00'
+  checked_at: '2026-12-17T10:00:41+00:00'
   result: auto
   tier: 0
   status: unknown
