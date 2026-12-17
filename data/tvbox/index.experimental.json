@@ -322,7 +322,7 @@
       "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -443,7 +443,8 @@
           "qq",
           "bilibili",
           "rrmj",
-          "hmdj"
+          "hmdj",
+          "fy-sh4k"
         ],
         "official_only": true
       }
@@ -478,16 +479,17 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "experimental-50059373589",
-  "generated_at": "2026-12-17T13:10:50+00:00",
+  "version": "experimental-50168688711",
+  "generated_at": "2026-12-17T22:13:17+00:00",
   "generated_by": "tvbox-harvest",
+  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
     "hlzy-my",
-    "lxyy-4k60",
     "mtzy",
     "p2100",
     "taopian",
+    "ty-tyyszy5-com",
     "zhuiying"
   ]
 }
