@@ -307,7 +307,7 @@
       "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -438,8 +438,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-50231736904",
-  "generated_at": "2026-12-18T05:32:24+00:00",
+  "version": "direct-50268637779",
+  "generated_at": "2026-12-18T09:53:19+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -452,7 +452,6 @@
     "hlzy-my",
     "mtzy",
     "p2100",
-    "taopian",
-    "ty-tyyszy5-com"
+    "taopian"
   ]
 }
