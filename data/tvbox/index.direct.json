@@ -142,7 +142,7 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -428,8 +428,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-50485290426",
-  "generated_at": "2026-12-19T12:15:18+00:00",
+  "version": "direct-50514840809",
+  "generated_at": "2026-12-19T17:12:12+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -440,10 +440,8 @@
   "_carried_over": [
     "dbzy",
     "hlzy-my",
-    "kuaichezy",
     "mtzy",
     "p2100",
-    "taopian",
-    "zuida"
+    "taopian"
   ]
 }
