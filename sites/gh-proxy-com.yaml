@@ -53,34 +53,34 @@ detect:
       - stage: tier2_no_match
         candidates_tried: 1
       - stage: no_dominant_detail_cluster
-        clusters: 18
+        clusters: 24
       - stage: tier4_skipped
         reason: no detail url sample
       - stage: indeterminate
     notes: []
     facts:
       server: cloudflare
-      html_bytes: 69525
+      html_bytes: 82462
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /go/yuncping
           count: 4
         - pattern: /docker
-          count: 3
+          count: 4
         - pattern: /sourceforge
-          count: 3
+          count: 4
         - pattern: /opensheet
-          count: 3
+          count: 4
+        - pattern: /blog
+          count: 4
         - pattern: /analytics
           count: 3
         - pattern: /docs
           count: 3
-        - pattern: /blog
-          count: 3
         - pattern: /link
           count: 3
-  checked_at: '2026-12-18T09:47:19+00:00'
+  checked_at: '2026-12-19T09:23:58+00:00'
   result: auto
   tier: 0
   status: unknown
