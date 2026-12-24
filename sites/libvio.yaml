@@ -60,7 +60,7 @@ detect:
     notes: []
     facts:
       server: 'cloudflare'
-      html_bytes: 20970
+      html_bytes: 20912
       is_html: true
       maccms_markers: []
       detail_link_clusters:
@@ -77,7 +77,7 @@ detect:
       detail_html_bytes: 0
       detail_sample_url: https://www.libvio.cam/detail/5813973.html
       detail_cluster: /detail/{slug}.html
-  checked_at: '2026-12-23T10:16:41+00:00'
+  checked_at: '2026-12-24T10:33:01+00:00'
   result: auto
   tier: 0
   status: unknown

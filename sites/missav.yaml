@@ -53,29 +53,25 @@ detect:
       - stage: tier2_no_match
         candidates_tried: 5
       - stage: tier3_probe
-        sample: https://missav.ws/en/fns-288
+        sample: https://missav.ws/dm4551182/en/1pondo
         static_m3u8: 0
         extracted_episodes: 0
-        player_marker_count: 2
-        player_markers:
-          - hls.js
-          - hls.min.js
+        player_marker_count: 0
       - stage: tier4_error
         error: "Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell\n\
           ╔═════════════════════════════"
       - stage: indeterminate
-    notes:
-      - player container present but zero static media URLs -> runtime-only
+    notes: []
     facts:
       server: cloudflare
-      html_bytes: 336892
+      html_bytes: 330900
       is_html: true
       maccms_markers: []
       detail_link_clusters:
-        - pattern: /en/{id}
-          count: 119
         - pattern: /{id}/en/{id}
-          count: 53
+          count: 86
+        - pattern: /en/{id}
+          count: 86
         - pattern: /localizedUrl(
           count: 24
         - pattern: /{id}
@@ -86,12 +82,12 @@ detect:
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /dm2/en/dass-217-english-subtitle
+        - pattern: /dm1/en/juny-104-english-subtitle
           count: 4
-      detail_html_bytes: 215405
-      detail_sample_url: https://missav.ws/en/fns-288
-      detail_cluster: /en/{id}
-  checked_at: '2026-12-23T10:16:53+00:00'
+      detail_html_bytes: 178739
+      detail_sample_url: https://missav.ws/dm4551182/en/1pondo
+      detail_cluster: /{id}/en/{id}
+  checked_at: '2026-12-24T10:33:58+00:00'
   result: auto
   tier: 0
   status: unknown
