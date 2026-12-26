@@ -442,8 +442,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-51860482791",
-  "generated_at": "2026-12-25T23:02:52+00:00",
+  "version": "direct-51905541804",
+  "generated_at": "2026-12-26T06:01:05+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -456,6 +456,7 @@
     "hlzy-my",
     "mtzy",
     "p2100",
-    "taopian"
+    "taopian",
+    "zuida"
   ]
 }
