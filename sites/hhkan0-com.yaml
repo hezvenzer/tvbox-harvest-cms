@@ -64,7 +64,7 @@ detect:
     notes: []
     facts:
       server: 'nginx '
-      html_bytes: 226165
+      html_bytes: 226147
       is_html: true
       maccms_markers: []
       detail_link_clusters:
@@ -84,10 +84,10 @@ detect:
           count: 3
         - pattern: /ranking/{slug}.html
           count: 2
-      detail_html_bytes: 105914
+      detail_html_bytes: 105839
       detail_sample_url: https://www.hhkan0.com/detail/386221.html
       detail_cluster: /detail/{slug}.html
-  checked_at: '2026-12-25T10:47:41+00:00'
+  checked_at: '2026-12-26T10:15:01+00:00'
   result: auto
   tier: 0
   status: unknown

@@ -68,30 +68,30 @@ detect:
       - player container present but zero static media URLs -> runtime-only
     facts:
       server: cloudflare
-      html_bytes: 335679
+      html_bytes: 329882
       is_html: true
       maccms_markers: []
       detail_link_clusters:
         - pattern: /en/{id}
-          count: 125
+          count: 118
         - pattern: /{id}/en/{id}
-          count: 44
+          count: 56
         - pattern: /localizedUrl(
           count: 24
         - pattern: /{id}
-          count: 23
+          count: 21
         - pattern: /itemUrl(item)
           count: 20
         - pattern: /{id}/en/uncensored-leak
           count: 4
         - pattern: '/item.dvd_id '
           count: 4
-        - pattern: /en/erofv-331-uncensored-leak
-          count: 4
-      detail_html_bytes: 209866
+        - pattern: /en/vip
+          count: 3
+      detail_html_bytes: 209802
       detail_sample_url: https://missav.ws/en/dldss-604
       detail_cluster: /en/{id}
-  checked_at: '2026-12-25T10:45:08+00:00'
+  checked_at: '2026-12-26T10:12:20+00:00'
   result: auto
   tier: 0
   status: unknown

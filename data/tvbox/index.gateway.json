@@ -472,8 +472,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-51905541804",
-  "generated_at": "2026-12-26T06:01:05+00:00",
+  "version": "gateway-51932439924",
+  "generated_at": "2026-12-26T10:18:15+00:00",
   "generated_by": "tvbox-harvest",
   "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
@@ -482,7 +482,6 @@
     "mtzy",
     "p2100",
     "taopian",
-    "zhuiying",
-    "zuida"
+    "zhuiying"
   ]
 }
